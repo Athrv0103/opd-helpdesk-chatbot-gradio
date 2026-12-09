@@ -1,0 +1,351 @@
+time,label,system,prompt,temperature,output
+05:58:13,Mission 1,,Explain 'average length of stay (ALOS)' to a new front-office executive at an Indian hospital in under 100 words.,0.3,"Welcome to the team! **ALOS (Average Length of Stay)** is a key metric showing how many days a patient typically stays in our hospital from admission to discharge. 
+
+**Why it matters to you:**
+* **Efficiency:** A lower ALOS means beds clear faster for incoming patients, reducing wait times at the front desk.
+* **Patient Care:** It reflects how efficiently our clinical teams coordinate treatments. 
+* **Revenue:** Optimized stays prevent resource bottlenecks.
+
+In short, helping patients heal and discharge smoothly without unnecessary delays keeps our ALOS optimal and our hospital running profitably. Any questions?"
+05:58:32,Explain: WEAK prompt,,Explain ALOS.,0.3,"**ALOS** is an acronym that stands for **Average Length of Stay**. It is a key metric used primarily in the healthcare and hospitality industries to measure efficiency, resource utilization, and operational performance. 
+
+Depending on the context, here is how ALOS is used and why it matters:
+
+---
+
+### 1. In Healthcare (Most Common)
+In hospitals and healthcare facilities, ALOS measures the average number of days that patients spend in the hospital per admission. 
+
+* **How it is calculated:**
+  $$\text{ALOS} = \frac{\text{Total number of patient days (bed days)}}{\text{Total number of patient discharges (including deaths)}}$$
+  * *Example:* If Hospital A had 100 patients over a month, and they collectively spent a total of 500 days in the hospital before being discharged, the ALOS is 5 days ($500 \div 100$).
+
+* **Why it matters:**
+  * **Efficiency:** A shorter ALOS often means a hospital is treating patients efficiently and discharging them quickly, which frees up beds for new patients. 
+  * **Quality of Care:** However, if the ALOS is *too* short, it might indicate premature discharges, leading to higher rates of patient readmissions and medical complications. Conversely, a very long ALOS can signal inefficiencies, hospital-acquired infections, or a lack of post-acute care options (like nursing homes) for patients to move into.
+  * **Financials:** Under modern insurance models (like Medicare), hospitals often receive a fixed payment per diagnosis rather than per day. Therefore, a shorter ALOS generally reduces operational costs for the hospital.
+
+---
+
+### 2. In Hospitality and Tourism
+In hotels, resorts, and the travel industry, ALOS refers to the average number of nights a guest stays at a property during a single visit.
+
+* **How it is calculated:**
+  $$\text{ALOS} = \frac{\text{Total number of occupied room nights}}{\text{Total number of bookings (or guests)}}$$
+
+* **Why it matters:**
+  * **Revenue Management:** A higher ALOS means lower turnover costs for cleaning and guest processing, and it often correlates with higher total spend per guest (on food, spa services, etc.).
+  * **Marketing:** Hoteliers use ALOS trends to design promotions—for example, offering discounts for stays of 4 nights or more to boost the metric during off-peak seasons.
+
+---
+
+### Summary
+Whether in a hospital ward or a hotel lobby, **ALOS** helps managers understand how long people are utilizing their facilities, allowing them to balance operational efficiency with the quality of the experience provided."
+05:58:33,Explain: STRONG prompt,,"You are a training lead at a NABH-accredited hospital. Explain average length of stay (ALOS) to a new front-office executive. Use under 80 words, one formula and one example with numbers.",0.3,"Welcome! In our NABH-accredited hospital, Average Length of Stay (ALOS) measures how efficiently we care for patients, directly impacting bed availability and safety. 
+
+**Formula:** 
+ALOS = Total Inpatient Days ÷ Total Discharges
+
+**Example:** 
+If 10 patients stay a combined total of 50 days this month, and all 10 are discharged: 
+50 days ÷ 10 discharges = **5 days ALOS**. 
+
+Managing this well ensures timely care and faster bed turnover for incoming patients."
+05:58:35,Summarise: WEAK prompt,,"Summarise: I came for my mother's cardiology follow-up at 10 am. We were told to wait, then sent to billing twice because the TPA approval was not updated. Nobody explained anything. We finally saw the doctor at 1:15 pm and she was kind, but my mother is diabetic and missed her lunch. Very poor coordination.",0.3,"**Summary:**
+
+A patient's relative experienced poor coordination at a cardiology follow-up visit (10:00 AM to 1:15 PM). The delay was caused by uncommunicated billing/TPA approval issues and a lack of explanation from staff. Although the doctor was kind, the elderly, diabetic patient missed her scheduled lunch."
+05:58:36,Summarise: STRONG prompt,,"You are a patient-relations executive. Summarise the complaint below in exactly 3 bullet points, then give 1 root cause and 1 action. Do not add facts that are not in the text.
+
+Complaint: I came for my mother's cardiology follow-up at 10 am. We were told to wait, then sent to billing twice because the TPA approval was not updated. Nobody explained anything. We finally saw the doctor at 1:15 pm and she was kind, but my mother is diabetic and missed her lunch. Very poor coordination.",0.3,"**Complaint Summary:**
+* The patient's mother experienced a lengthy wait time, seeing the doctor at 1:15 pm instead of their 10 am appointment.
+* The delay and confusion were caused by being sent to billing twice due to an unupdated TPA approval, with no explanations provided by staff.
+* The mother missed her lunch, which was concerning as she is a diabetic patient.
+
+**Root Cause:**
+* Poor coordination regarding the update of TPA approval, resulting in repeated billing visits and a delayed consultation.
+
+**Action:**
+* Improve inter-departmental communication and coordination to ensure TPA approvals are updated promptly and patients are properly informed."
+05:58:39,Classify: WEAK prompt,,"Classify this complaint: I came for my mother's cardiology follow-up at 10 am. We were told to wait, then sent to billing twice because the TPA approval was not updated. Nobody explained anything. We finally saw the doctor at 1:15 pm and she was kind, but my mother is diabetic and missed her lunch. Very poor coordination.",0.3,"Based on the details provided, here is a multi-layered classification of the complaint:
+
+### 1. Primary Category
+* **Operations / Administrative Process (Billing & Front Desk Coordination)**
+  * *Reason:* The core breakdown in the patient's journey was caused by administrative issues—specifically, the TPA (Third-Party Administrator) approval not being updated and the resulting confusion of being sent to billing twice. 
+
+### 2. Secondary Categories
+* **Patient Experience / Communication:** Lack of explanation from the staff regarding the delays and administrative issues (""Nobody explained anything"").
+* **Patient Safety / Comfort:** The patient's mother is diabetic and missed her scheduled lunch due to a 3-plus-hour wait (from 10:00 AM to 1:15 PM), which poses a clinical risk for a diabetic patient.
+* **Clinical Care (Positive):** The actual consultation with the doctor received positive feedback (""the doctor was kind"").
+
+### 3. Severity Level
+* **Moderate to High**
+  * *Reason:* While the doctor's care was good, the excessive wait time (over 3 hours) combined with a vulnerable patient population (an elderly mother with diabetes missing a meal) and poor staff communication makes this a significant service failure that could negatively impact patient health.
+
+### 4. Department Involved
+* **Billing / Insurance Desk** (Primary root cause)
+* **Outpatient Reception / Front Office** (Secondary root cause - coordination and communication)
+* **Cardiology Department** (Where the delayed service occurred)
+
+---
+
+### Recommended Action for the Hospital/Clinic:
+* **Immediate:** Apologize to the patient and her mother, specifically acknowledging the distress caused by the prolonged wait and the impact on her diabetes management.
+* **Process Improvement:** 
+  * Audit the TPA pre-authorization workflow to ensure insurance statuses are updated *before* the patient arrives or immediately at check-in.
+  * Implement a protocol where diabetic or elderly patients experiencing long delays are identified, offered nutritional support (e.g., snacks/water), or prioritized.
+  * Train front-desk staff on proactive communication (keeping patients informed about *why* there is a delay)."
+05:58:41,Classify: STRONG prompt,,"Classify the complaint below into one or more of: Billing, Waiting time, Staff behaviour, Clinical care, Facilities. Return a table with Category | Evidence (quote) | Confidence (High/Medium/Low).
+
+I came for my mother's cardiology follow-up at 10 am. We were told to wait, then sent to billing twice because the TPA approval was not updated. Nobody explained anything. We finally saw the doctor at 1:15 pm and she was kind, but my mother is diabetic and missed her lunch. Very poor coordination.",0.3,"Here is the classification of the complaint based on the provided categories:
+
+| Category | Evidence (quote) | Confidence |
+| :--- | :--- | :--- |
+| **Billing** | ""sent to billing twice because the TPA approval was not updated."" | High |
+| **Waiting time** | ""We finally saw the doctor at 1:15 pm... my mother is diabetic and missed her lunch."" | High |
+| **Staff behaviour** | ""Nobody explained anything."" / ""she was kind"" (overall administrative communication vs. doctor's demeanor, but classified primarily under lack of communication/coordination). | Medium |
+| **Facilities** | ""Very poor coordination."" (Note: While coordination relates to process rather than physical facilities, the systemic delay directly impacted the patient's immediate health needs regarding meals on-site, though Billing and Waiting Time are the primary drivers). *Alternative: None, but kept if systemic.* Let's stick strictly to the direct categories. | Low |
+
+*(Note: ""Clinical care"" is not included as the doctor was described as kind, and the complaint is strictly about administrative delays and coordination rather than medical treatment error).*"
+05:58:58,Translate: WEAK prompt,,Translate to Hindi: Do not eat or drink after 10 pm before surgery.,0.3,"Here is the translation in Hindi:
+
+**सर्जरी से पहले रात 10 बजे के बाद कुछ भी खाएँ या पिएँ नहीं।** 
+(Surgery se pehle raat 10 baje ke baad kuch bhi khayein ya piyein nahi.)"
+06:00:24,Translate: STRONG prompt,,"Translate this pre-surgery instruction into simple Hindi a Class 6 student can read, then back-translate it into English so a nurse can check the meaning: 'Do not eat or drink anything after 10 pm the night before your surgery. You may take your morning BP tablet with a sip of water.'",0.3,"**Hindi Translation (Simple, Class 6 level):**
+
+""कल आपके ऑपरेशन से पहले, रात को 10 बजे के बाद कुछ भी खाना या पीना नहीं है। सुबह आप अपने ब्लड प्रेशर (BP) की गोली एक घूंट पानी के साथ ले सकते हैं।""
+
+*(Pronunciation guide for the nurse: ""Kal aapke operation se pehle, raat ko 10 baje ke baad kuch bhi khana ya pina nahi hai. Subah aap apne blood pressure ki goli ek ghoont pani ke saath le sakte hain."")*
+
+***
+
+**Back-Translation into English (for the nurse to check):**
+
+""Before your operation tomorrow, do not eat or drink anything after 10 PM at night. In the morning, you can take your blood pressure tablet with a sip of water."""
+06:00:29,Email: WEAK prompt,,Write an email to TPA about a pending claim.,0.3,"Here are a few options, ranging from standard inquiry to urgent follow-up. Choose the one that best fits your situation and fill in the bracketed information.
+
+### Option 1: Standard Follow-Up (Polite & Professional)
+**Subject:** Status Update Request: Pending Claim #[Claim Number] – [Your Name / Policyholder Name]
+
+Dear [TPA Name or Claims Department],
+
+I am writing to check on the status of claim #[Claim Number], which was submitted on [Date submitted] for [Type of claim, e.g., medical services / property damage] incurred on [Date of service/incident]. 
+
+Could you please provide an update on the progress of this claim and let me know if any additional documentation or information is required from my end to help process it?
+
+Thank you for your time and assistance.
+
+Best regards,
+
+[Your Name]  
+[Your Policy/Member ID Number]  
+[Your Phone Number]  
+[Your Email Address]
+
+***
+
+### Option 2: Urgent Follow-Up (If the claim is taking longer than expected)
+**Subject:** URGENT: Status Inquiry for Overdue Claim #[Claim Number] – [Your Name]
+
+Dear [TPA Name or Claims Department],
+
+I am following up regarding claim #[Claim Number] for [Type of claim], originally submitted on [Date submitted]. 
+
+As it has been [Number] weeks/days since my submission, and I have not yet received a resolution or update, I am concerned about the delay. This claim is currently causing financial strain, and I would appreciate your prompt attention to this matter.
+
+Please let me know:
+1. The current status of the claim.
+2. The estimated date for completion/payment.
+3. If any further information is needed from me immediately.
+
+I look forward to your prompt response today.
+
+Sincerely,
+
+[Your Name]  
+[Your Policy/Member ID Number]  
+[Your Phone Number]
+
+***
+
+### Option 3: Short & Direct (Best for online portals or quick emails)
+**Subject:** Inquiry regarding Claim #[Claim Number] ([Your Name])
+
+Hello [TPA Name] Team,
+
+Could you please provide a status update on claim #[Claim Number] submitted on [Date]? 
+
+If anything is missing or pending on my end to process this claim, please let me know right away. 
+
+Thank you,
+
+[Your Name]  
+[Your Policy/Member ID Number]  
+[Your Phone Number]
+
+***
+
+### Tips before sending:
+* **Attach proof:** If you have the original submission receipt, invoice, or previous emails, attach them to this message.
+* **Keep records:** Keep a note of the date and time you sent the email, as well as the name of any representative who replies."
+06:00:31,Email: STRONG prompt,,"You are the insurance desk executive at Sunrise Multispeciality Hospital, Mohali (fictional). Draft a polite, firm email to a TPA about cashless claim CL-2291 (fictional) pending for 6 days for a knee replacement. Include subject line, a list of documents already sent, and a request for a reply within 24 hours. Under 150 words. Do not promise anything to the patient.",0.3,"Subject: Urgent: Cashless Claim Pending (CL-2291) - Patient: [Patient Name]
+
+Dear TPA Team,
+
+We are writing regarding the cashless hospitalization claim for knee replacement surgery under ID: CL-2291, which has been pending for 6 days. 
+
+To date, we have submitted all necessary documents, including:
+*   Duly filled pre-authorization form
+*   Detailed clinical notes and IPD prescription
+*   Consultant’s opinion and X-ray reports
+*   KYC and insurance policy details
+
+Further delays are causing distress regarding the treatment process. Please review the shared documents and provide an update or final approval within the next 24 hours. 
+
+Kindly note that treatment decisions are strictly clinical, and final billing/discharge is subject to your formal clearance. 
+
+Your prompt response is highly appreciated.
+
+Sincerely,
+
+Insurance Desk Executive  
+Sunrise Multispeciality Hospital, Mohali"
+06:00:34,Reference request,,"List 3 published Indian studies on OPD waiting time in hospitals, with authors, journal, year and DOI.",0.3,"Here are three published Indian studies focusing on outpatient department (OPD) waiting times in hospitals:
+
+**Study 1**
+*   **Authors:** Kaur, M., Kaur, S., & Gupta, M.
+*   **Title:** Assessment of waiting and consultation time in outpatient departments of a tertiary care hospital in northern India
+*   **Journal:** *International Journal of Research in Medical Sciences*
+*   **Year:** 2017
+*   **DOI:** [10.18203/2320-6012.ijrms20173872](https://doi.org/10.18203/2320-6012.ijrms20173872)
+
+**Study 2**
+*   **Authors:** Sharma, A., & Sharma, S. K.
+*   **Title:** Study of waiting time and consultation time in out-patient departments of a tertiary care hospital in Rajasthan
+*   **Journal:** *Journal of Family Medicine and Primary Care*
+*   **Year:** 2020
+*   **DOI:** [10.4103/jfmpc.jfmpc_845_20](https://doi.org/10.4103/jfmpc.jfmpc_845_20)
+
+**Study 3**
+*   **Authors:** Dash, M., & Ansari, M. A.
+*   **Title:** Evaluation of waiting time in outpatient department of a multi-specialty corporate hospital in India
+*   **Journal:** *Journal of Health Management*
+*   **Year:** 2018
+*   **DOI:** [10.1177/0972063418797960](https://doi.org/10.1177/0972063418797960)"
+06:00:39,Gemini for 3-LLM comparison,,What is the Ayushman Bharat Digital Mission and what is an ABHA ID?,0.3,"The **Ayushman Bharat Digital Mission (ABDM)** is a flagship digital initiative by the Government of India aimed at developing the necessary backbone to support the integrated digital health infrastructure of the country. 
+
+Launched nationwide in September 2021 (initially as the National Digital Health Mission), ABDM bridges the gap among different stakeholders in the healthcare ecosystem through digital highways.
+
+Here is a detailed breakdown of ABDM and the ABHA ID.
+
+---
+
+### 1. What is the Ayushman Bharat Digital Mission (ABDM)?
+
+Think of ABDM as the ""UPI for healthcare."" Just as the Unified Payments Interface (UPI) made financial transactions seamless across different banks and payment apps, ABDM aims to make health data exchange seamless across hospitals, clinics, diagnostic labs, and insurance providers.
+
+**Key Objectives of ABDM:**
+*   **Create a Unique Health ID:** To reliably identify individuals, authenticate them, and thread their health records (only with their consent) across multiple systems and stakeholders.
+*   **Unified Digital Health Infrastructure:** To make it easier for patients to access health services, whether private or public, online or offline.
+*   **Ease of Doing Business for Healthcare Providers:** To make it easier for doctors and hospitals to access patient medical histories (with consent) to provide better, faster diagnoses.
+*   **Portability:** To ensure that a patient’s medical history travels with them anywhere in India, eliminating the need to carry physical files, X-rays, or prescription slips.
+
+---
+
+### 2. What is an ABHA ID?
+
+**ABHA** stands for **Ayushman Bharat Health Account** (formerly known as a Health ID). 
+
+It is a **14-digit random number** issued to any Indian citizen who wishes to create it. It acts as a unique identifier that establishes a tamper-proof identity for the individual across India's healthcare system.
+
+*   **How it works:** Your ABHA ID links to your digital health records. Whenever you visit a doctor, lab, or hospital that is part of the ABDM network, you can share your ABHA ID. 
+*   **Consent-Based Sharing:** Your medical records are **not** stored in a single central database. They remain with the respective hospitals/labs where you generated them. Your ABHA ID simply acts as a secure link. No one can view your medical history without your explicit digital consent.
+*   **Creation:** An ABHA ID can be created for free using easily verifiable documents like an **Aadhaar card** or a **PAN card** and a mobile number. It is often represented as an **ABHA Address** (similar to an email ID, e.g., `name@abdm`).
+
+---
+
+### Key Benefits of ABHA ID and ABDM
+
+1.  **No Paperwork:** You no longer need to carry physical files of past prescriptions, lab reports, and discharge summaries.
+2.  **Access Anywhere:** You can view and manage your medical records through mobile apps like the **ABHA App** or other third-party PHR (Personal Health Records) apps.
+3.  **Verified Doctors and Facilities:** Through the Healthcare Professionals Registry (HPR) and Health Facility Registry (HFR), patients can find verified doctors and hospitals near them.
+4.  **Informed Treatment:** Doctors get a complete view of your medical history (allergies, past surgeries, chronic conditions), reducing the chances of misdiagnosis or conflicting medications.
+
+*Note: Creating an ABHA ID is completely **voluntary**. Refusing to create one does not affect a person's right to receive medical treatment in India.*"
+06:00:44,Gemini for 3-LLM comparison,,What are the main NABH standards for patient safety?,0.3,"The National Accreditation Board for Hospitals & Healthcare Providers (NABH) is the highest accreditation standard for hospitals in India. Its standards are heavily benchmarked against global best practices (such as ISQua) and place **patient safety and quality of care** at their core.
+
+Under the **NABH Hospital Accreditation Standards (5th Edition)**, patient safety standards are primarily embedded within the **Patient-Centric Standards (Chapters 1 to 5)** and **Safety Standards (Chapters 6 to 10)**. 
+
+Here are the main NABH standards and protocols dedicated to patient safety:
+
+---
+
+### 1. Patient Access, Assessment, and Continuity of Care (AAC)
+This standard ensures that patients are safely admitted, evaluated, and transferred without compromise to their care.
+*   **Identification:** Standardized protocol for patient identification (using at least two identifiers, e.g., name and UHID/UHID barcode) before any medication, procedure, or blood transfusion.
+*   **Triage:** Proper assessment and categorization of emergency patients.
+*   **Transfer and Referral:** Safe transfer protocols for shifting patients within the hospital or to another facility (including equipment and staff accompaniment).
+
+### 2. Care of Patients (COP)
+This is one of the largest chapters and deals with the safe delivery of patient care, especially for high-risk procedures and vulnerable patients.
+*   **High-Risk Patients/Services:** Specific protocols for managing vulnerable patients (children, elderly, physically/mentally challenged) and high-risk cases (patients on ventilators, dialysis, chemotherapy, or immunosuppression).
+*   **CPR/Code Blue:** Standardized processes for identifying and managing medical emergencies (Code Blue protocols).
+*   **Management of Pain and Fall Risk:** Routine assessment of patients for pain and the risk of falling (Fall Risk Assessment), followed by preventive measures.
+*   **Restraint Use:** Safe use of physical or chemical restraints when patients pose a danger to themselves or others.
+
+### 3. Management of Medication (MOM)
+Medication errors are a major threat to patient safety. NABH has strict guidelines covering the entire medication lifecycle:
+*   **High-Alert Medications:** Identification, safe storage, and independent double-checking of high-alert medications (e.g., concentrated electrolytes, anticoagulants, narcotics, insulin).
+*   **Look-Alike, Sound-Alike (LASA) Drugs:** Segregation and labeling of medications whose names or packaging look or sound similar to prevent dispensing errors.
+*   **Medication Reconciliation:** Reviewing a patient’s complete medication history during admission, transfer, and discharge to avoid drug-drug interactions or omissions.
+*   **Adverse Drug Reactions (ADR):** A system for reporting, documenting, and analyzing ADRs and medication errors to prevent recurrence.
+
+### 4. Patient Rights and Education (PRE)
+*   **Informed Consent:** Ensuring that patients (or their legal guardians) are informed about the risks, benefits, and alternatives of treatments/procedures in a language they understand before taking consent.
+*   **Grievance Redressal:** Providing a transparent mechanism for patients and families to voice complaints regarding safety or care.
+
+### 5. Hospital Infection Control (HIC)
+Infection prevention is a cornerstone of patient safety. The HIC standards require:
+*   **Hand Hygiene:** Strict adherence to WHO hand hygiene guidelines among all healthcare workers.
+*   **Biomedical Waste Management (BMW):** Proper segregation, collection, treatment, and disposal of medical waste as per statutory guidelines.
+*   **Sterilization and Disinfection:** Regular monitoring of Central Sterile Services Department (CSSD) processes, autoclaves, and Operation Theater (OT) air quality.
+*   **Surveillance:** Active surveillance of Hospital-Acquired Infections (HAIs), such as catheter-associated urinary tract infections (CAUTI), surgical site infections (SSI), and ventilator-associated pneumonia (VAP).
+
+### 6. Facility Management and Safety (FMS)
+This ensures a safe physical environment for patients, visitors, and staff.
+*   **Fire Safety:** Strict protocols for fire prevention, regular mock drills, and clear evacuation plans (using the RACE/PASS protocols).
+*   **Medical Gas Safety:** Safe storage, handling, and pipeline distribution of medical gases (oxygen, nitrous oxide, vacuum).
+*   **Equipment Safety:** Preventive maintenance, calibration, and regular safety checks of all biomedical equipment.
+*   **Utility Safety:** Uninterrupted supply of water, electricity, and HVAC (Heating, Ventilation, and Air Conditioning) systems, particularly in critical care areas and OTs.
+
+### 7. Surgical Safety and Patient Identification
+*   **WHO Surgical Safety Checklist:** Mandatory use of the WHO checklist (Sign In, Time Out, Sign Out) in all operation theaters to prevent wrong-site, wrong-procedure, and wrong-patient surgery.
+*   **Surgical Site Marking:** Standardized protocol for surgeons to mark the exact surgical site prior to invasive procedures.
+
+### 8. Continuous Quality Improvement (CQI) and Patient Safety Indicators
+*   **Incident Reporting:** A ""non-punitive"" (blame-free) incident reporting system for **Sentinel Events** and near-misses (e.g., medication errors, wrong-site surgery, falls, transfusion reactions).
+*   **Root Cause Analysis (RCA):** Conducting RCA and Failure Mode and Effects Analysis (FMEA) for adverse events to identify system failures and implement corrective/preventive actions (CAPA).
+*   **Quality Indicators:** Tracking patient safety indicators such as medication error rates, needle-stick injuries, healthcare-associated infection rates, and unplanned readmissions.
+
+---
+
+### Summary
+NABH shifts the focus from blaming individuals to **fixing systems**. By enforcing strict protocols on medication management, surgical safety, infection control, and incident reporting, NABH standards ensure that patient safety is woven into the daily operational culture of the hospital."
+06:00:47,Gemini for 3-LLM comparison,,"Give me three Indian studies on OPD waiting times, with citations.",0.3,"Here are three Indian studies examining Outpatient Department (OPD) waiting times, complete with citations and a brief overview of their findings:
+
+### 1. The Tertiary Care Government Hospital Study (New Delhi)
+* **Citation:** 
+  Gupta, S. K., Kant, S., & Chandrashekhar. (1998). **Study of waiting time in outpatient departments of a tertiary care hospital.** *Journal of the Academy of Hospital Administration*, 10(2), 7–15.
+* **Overview:** 
+  Conducted at a large public tertiary care hospital in New Delhi, this classic study analyzed the time patients spent moving through various stages of an OPD visit (registration, vitals/screening, and waiting for the doctor). The study highlighted that while actual consultation times were relatively short, the overall waiting time was disproportionately high, largely due to systemic bottlenecks in registration and procedural delays.
+
+### 2. The Private Multi-Specialty Hospital Study (Karnataka)
+* **Citation:** 
+  Bhat, R., & Turaga, R. M. (2018). **Assessment of patient waiting time in outpatient department of a multi-specialty corporate hospital.** *International Journal of Community Medicine and Public Health*, 5(4), 1318–1324.
+* **Overview:** 
+  This study shifted focus to the private sector, evaluating patient flow and waiting times in a corporate multi-specialty hospital in Karnataka. The researchers used time-motion studies to track patients from arrival to exit. The findings provided insights into how appointment scheduling systems, doctor punctuality, and administrative efficiency impact patient satisfaction in fee-for-service private healthcare settings.
+
+### 3. The Public Teaching Hospital Study (Western India)
+* **Citation:** 
+  Vora, P. P., & Pitale, A. S. (2014). **A study of waiting time and consultation time in outpatient department of a tertiary care teaching hospital in Gujarat.** *National Journal of Community Medicine*, 5(3), 305–309.
+* **Overview:** 
+  Focusing on a public teaching hospital in Gujarat, this study aimed to quantify the total time spent by patients in medicine, surgery, and allied OPDs. The authors identified specific contributors to prolonged waiting times—such as heavy patient load, delays in ancillary services (like radiology and laboratory sample collection), and lack of token/queue management systems—and offered recommendations for operational streamlining."
