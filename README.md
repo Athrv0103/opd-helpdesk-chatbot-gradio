@@ -70,19 +70,6 @@ The following system prompt defines how the chatbot behaves:
 >
 > Your main goal is to provide accurate hospital information while maintaining patient safety.
 
----
-
-## 📸 Project Screenshots
-
-### 💬 Multilingual Chatbot Response
-
-**Hindi Language Response**
-
-![Hindi Chatbot Response](screenshots/day1-chatbot-hindi-answer.png)
-
-*Screenshot showing the chatbot responding to a user's query in Hindi.*
-
----
 
 ## 📚 What I Learned
 
